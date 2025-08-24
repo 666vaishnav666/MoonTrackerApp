@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Moon Phase Tracker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <h1>🌙 Moon Phase Tracker</h1>
+
+    <section id="today" class="moon-card">
+      <h2>Today</h2>
+      <p id="today-date"></p>
+      <p id="today-time" class="time"></p>
+      <img id="today-img" src="" alt="Today's Moon Phase" />
+      <p id="today-label" class="label"></p>
+    </section>
+
+    <button id="nextBtn" type="button">Next 7 Days</button>
+
+    <section id="next-days" class="days-grid" aria-live="polite"></section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
